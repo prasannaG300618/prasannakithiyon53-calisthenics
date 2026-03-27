@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expert Fitness Solutions | Calisthenics</title>
+  <meta name="description" content="Transform your body and mind with our innovative fitness solutions, including web development, mobile application development, and AI automation.">
+  <meta name="keywords" content="fitness solutions, web development, mobile application development, AI automation, expert fitness services">
+  <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+  <link rel="stylesheet" href="https://unpkg.com/lucide@latest">
+  <style>
+    /* Custom HSL-based color scale */
+    :root {
+      --primary: hsl(210, 60%, 50%);
+      --secondary: hsl(120, 60%, 50%);
+      --accent: hsl(0, 100%, 50%);
+      --background: hsl(0, 0%, 95%);
+      --text: hsl(0, 0%, 10%);
+    }
+
+    /* Typography */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+    /* Custom typography styles */
+    body {\      font-family: 'Inter', sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--primary);
+    }
+
+    p {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text);
+    }
+
+    /* Custom layout styles */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .section {
+      background-color: var(--background);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid var(--text);
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    .section-content {
+      padding: 20px;
+    }
+
+    .section-footer {
+      padding: 10px;
+      border-top: 1px solid var(--text);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid var(--text);
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    .section-content {
+      padding: 20px;
+    }
+
+    .section-footer {
+      padding: 10px;
+      border-top: 1px solid var(--text);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container flex justify-between items-center py-4">
+      <a href="#" class="text-lg font-bold text-primary">Calisthenics</a>
+      <ul class="flex items-center">
+        <li><a href="#" class="text-lg font-bold text-primary">Home</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">About</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">Services</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="hero" class="section">
+      <div class="container flex flex-col items-center justify-center h-screen">
+        <h1 class="section-title text-5xl font-bold text-primary">Expert Fitness Solutions</h1>
+        <p class="section-subtitle text-2xl font-bold text-text">Transform your body and mind with our innovative fitness solutions</p>
+        <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary">Get Started Today!</button>
+      </div>
+    </section>
+    <section id="services" class="section">
+      <div class="container flex flex-col items-center justify-center h-screen">
+        <h2 class="section-title text-4xl font-bold text-primary">Our Expert Fitness Services</h2>
+        <p class="section-subtitle text-2xl font-bold text-text">Discover how our innovative solutions can transform your fitness journey</p>
+        <ul class="section-content list-none flex flex-col items-center justify-center">
+          <li><p class="text-lg font-bold text-text">Web development: Our team of experts can help you create a custom website that showcases your fitness brand and helps you reach a wider audience.</p></li>
+          <li><p class="text-lg font-bold text-text">Mobile application development: Our mobile apps are designed to help you stay on track with your fitness goals, whether you're a beginner or an experienced athlete.</p></li>
+          <li><p class="text-lg font-bold text-text">AI automation: Our AI-powered solutions can help you streamline your fitness routine and achieve your goals faster.</p></li>
+        </ul>
+        <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary">Learn More</button>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container flex flex-col items-center justify-center h-screen">
+        <h2 class="section-title text-4xl font-bold text-primary">About Us</h2>
+        <p class="section-subtitle text-2xl font-bold text-text">Meet the team behind Calisthenics</p>
+        <p class="section-content text-lg font-bold text-text">At Calisthenics, we're passionate about helping people achieve their fitness goals. Our team of professionals is dedicated to providing expert fitness solutions that are tailored to meet the unique needs of each client.</p>
+        <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary">Meet the Team</button>
+      </div>
+    </section>
+    <section id="testimonials" class="section">
+      <div class="container flex flex-col items-center justify-center h-screen">
+        <h2 class="section-title text-4xl font-bold text-primary">What Our Clients Say</h2>
+        <p class="section-subtitle text-2xl font-bold text-text">Real stories from real clients</p>
+        <blockquote class="section-content text-lg font-bold text-text">Calisthenics has been a game-changer for me. Their web development services helped me create a website that showcases my fitness brand and attracts new clients. I highly recommend them!</blockquote>
+        <blockquote class="section-content text-lg font-bold text-text">I was skeptical at first, but Calisthenics' mobile application development services really delivered. Their app helped me stay on track with my fitness goals and achieve results faster than ever before.</blockquote>
+        <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary">Read More Testimonials</button>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <div class="container flex flex-col items-center justify-center h-screen">
+        <h2 class="section-title text-4xl font-bold text-primary">Get in Touch</h2>
+        <p class="section-subtitle text-2xl font-bold text-text">Ready to transform your fitness journey? Contact us today!</p>
+        <p class="section-content text-lg font-bold text-text">At Calisthenics, we're committed to providing expert fitness solutions that meet the unique needs of each client. If you're ready to take the first step towards a healthier, happier you, contact us today!</p>
+        <p class="section-content text-lg font-bold text-text">Phone: 555-555-5555 | Email: <a href="mailto:info@calisthenics.com" class="text-lg font-bold text-primary">info@calisthenics.com</a> | Address: 123 Main St, Anytown, USA</p>
+        <button class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary">Contact Us</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav class="container flex justify-between items-center py-4">
+      <p class="text-lg font-bold text-primary">Calisthenics &copy; 2023</p>
+      <ul class="flex items-center">
+        <li><a href="#" class="text-lg font-bold text-primary">Home</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">About</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">Services</a></li>
+        <li><a href="#" class="text-lg font-bold text-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Vanilla JavaScript for interactions
+    const buttons = document.querySelectorAll("button");
+    buttons.forEach(button => {
+      button.addEventListener("mouseover", () => {
+        button.style.transform = "scale(1.1)";
+      });
+      button.addEventListener("mouseout", () => {
+        button.style.transform = "scale(1)";
+      });
+    });
+  </script>
+</body>
+</html>
